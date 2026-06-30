@@ -1,2 +1,2 @@
 # Typescript
-Aula TS, definição de tipos
+Aula TS, definição de tipos de dados e maniulação
